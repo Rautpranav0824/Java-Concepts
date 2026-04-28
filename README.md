@@ -11,4 +11,4 @@ A small Java project built to practice **ArrayList** and **LinkedList**.
 Built for learning purposes to understand when and why to use each data structure.
 
 ## Status
-🚧 Work in progress
+ Work in progress
